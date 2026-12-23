@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "snowflake": {
+      "url": "https://<orgname>-<account_name>.snowflakecomputing.com/api/v2/databases/ANNUITY_LAB/schemas/AI/mcp-servers/ANNUITY_MCP",
+      "auth": {
+        "CLIENT_ID": "${env:MCP_CLIENT_ID}",
+        "CLIENT_SECRET": "${env:MCP_CLIENT_SECRET}"
+      }
+    }
+  }
+}
